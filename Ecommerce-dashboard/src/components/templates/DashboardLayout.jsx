@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import Sidebar from '../organisms/Sidebar'
-import './DashboardLayout.css'
-
+import './Dashboardlayout.css'
 function DashboardLayout({ children }) {
 
     const [sidebarAbierto, setSidebarAbierto] = useState(false)
